@@ -1,13 +1,13 @@
 using UnityEngine;
 
-public class PlayerCollision : MonoBehaviour
+public class TestTriggerCollision : MonoBehaviour
 {
-    void OnCollisionEnter2D(Collision2D collision)
+    void OnCollisionEnter(Collision collision)
     {
         Debug.Log("Collision với: " + collision.gameObject.name);
     }
 
-    void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter(Collider other)
     {
         Debug.Log("Trigger với: " + other.gameObject.name);
     }
